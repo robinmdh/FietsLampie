@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Fietslampie</string>
+    <string name="app_title">Fietslampie</string>
+    <string name="subtitle">Éclairage d\'urgence pour vélo</string>
+    <string name="description">Vous voulez rentrer à vélo mais vous n\'avez pas d\'éclairage de vélo ? Restez en sécurité en appuyant sur le bouton et en tenant votre téléphone au-dessus de votre épaule pour que ceux derrière vous puissent voir la lumière rouge de votre écran et que la lampe torche éclaire votre chemin.</string>
+    <string name="kofi_support">Vous aimez l\'app ? Offrez-moi un café ! ☕</string>
+    <string name="kofi_url">https://ko-fi.com/bobsico</string>
+    <string name="button_start">Démarrer</string>
+    <string name="button_stop">Arrêter</string>
+
+    <!-- Permissions and errors -->
+    <string name="permission_granted">Autorisation caméra accordée - lampe torche prête !</string>
+    <string name="permission_denied">Autorisation caméra refusée - la lampe torche ne fonctionnera pas</string>
+    <string name="no_flashlight">Aucune lampe torche trouvée sur cet appareil</string>
+    <string name="flashlight_not_available">Lampe torche non disponible</string>
+    <string name="permission_required">Autorisation caméra requise pour la lampe torche</string>
+    <string name="flashlight_failed">Échec de l\'allumage de la lampe torche : %s</string>
+    <string name="unexpected_error">Erreur inattendue : %s</string>
+</resources>

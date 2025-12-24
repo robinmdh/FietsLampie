@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Fietslampie</string>
+    <string name="app_title">Fietslampie</string>
+    <string name="subtitle">Luce di emergenza per bicicletta</string>
+    <string name="description">Vuoi tornare a casa in bicicletta ma non hai la luce? Rimani al sicuro premendo il pulsante e tenendo il telefono sopra la spalla in modo che chi è dietro possa vedere la luce rossa dello schermo e la torcia illumini il tuo percorso.</string>
+    <string name="kofi_support">Ti piace l\'app? Offrimi un caffè! ☕</string>
+    <string name="kofi_url">https://ko-fi.com/bobsico</string>
+    <string name="button_start">Avvia</string>
+    <string name="button_stop">Ferma</string>
+
+    <!-- Permissions and errors -->
+    <string name="permission_granted">Permesso fotocamera concesso - torcia pronta!</string>
+    <string name="permission_denied">Permesso fotocamera negato - la torcia non funzionerà</string>
+    <string name="no_flashlight">Nessuna torcia trovata su questo dispositivo</string>
+    <string name="flashlight_not_available">Torcia non disponibile</string>
+    <string name="permission_required">Permesso fotocamera richiesto per la torcia</string>
+    <string name="flashlight_failed">Impossibile accendere la torcia: %s</string>
+    <string name="unexpected_error">Errore imprevisto: %s</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Fietslampie</string>
+    <string name="app_title">Fietslampie</string>
+    <string name="subtitle">Nødlys til cykel</string>
+    <string name="description">Vil du cykle hjem, men har du ikke cykellys? Vær sikker ved at trykke på knappen og holde telefonen over din skulder, så folk bag dig kan se det røde lys fra din skærm, og lygten oplyser din vej fremad.</string>
+    <string name="kofi_support">Kan du lide appen? Køb mig en kaffe! ☕</string>
+    <string name="kofi_url">https://ko-fi.com/bobsico</string>
+    <string name="button_start">Start</string>
+    <string name="button_stop">Stop</string>
+
+    <!-- Permissions and errors -->
+    <string name="permission_granted">Kameratilladelse givet - lommelygte klar!</string>
+    <string name="permission_denied">Kameratilladelse nægtet - lommelygte virker ikke</string>
+    <string name="no_flashlight">Ingen lommelygte fundet på denne enhed</string>
+    <string name="flashlight_not_available">Lommelygte ikke tilgængelig</string>
+    <string name="permission_required">Kameratilladelse krævet til lommelygte</string>
+    <string name="flashlight_failed">Kunne ikke tænde lommelygte: %s</string>
+    <string name="unexpected_error">Uventet fejl: %s</string>
+</resources>

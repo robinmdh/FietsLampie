@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Fietslampie</string>
+    <string name="app_title">Fietslampie</string>
+    <string name="subtitle">Noodlampje voor de fiets</string>
+    <string name="description">Wil je naar huis fietsen maar heb je geen fietslampje? Blijf veilig door op de knop te drukken en je telefoon boven je schouder te houden zodat mensen achter je het rode licht van je scherm kunnen zien en de zaklamp je pad vooruit verlicht.</string>
+    <string name="kofi_support">Blij met de app? Trakteer me op een koffie! ☕</string>
+    <string name="kofi_url">https://ko-fi.com/bobsico</string>
+    <string name="button_start">Start</string>
+    <string name="button_stop">Stop</string>
+
+    <!-- Permissions and errors -->
+    <string name="permission_granted">Camera toestemming verleend - zaklamp klaar!</string>
+    <string name="permission_denied">Camera toestemming geweigerd - zaklamp werkt niet</string>
+    <string name="no_flashlight">Geen zaklamp gevonden op dit apparaat</string>
+    <string name="flashlight_not_available">Zaklamp niet beschikbaar</string>
+    <string name="permission_required">Camera toestemming vereist voor zaklamp</string>
+    <string name="flashlight_failed">Kan zaklamp niet aanzetten: %s</string>
+    <string name="unexpected_error">Onverwachte fout: %s</string>
+</resources>

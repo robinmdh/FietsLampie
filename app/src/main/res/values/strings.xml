@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Fietslampie</string>
+    <string name="app_title">Fietslampie</string>
+    <string name="subtitle">Emergency Bike Light</string>
+    <string name="description">Want to cycle home but have no bike light? Stay safe by pressing the button and holding your phone above your shoulder so those behind you can see the red light of your screen and the flashlight illuminates your path forward.</string>
+    <string name="kofi_support">Enjoying the app? Buy me a coffee! ☕</string>
+    <string name="kofi_url">https://ko-fi.com/bobsico</string>
+    <string name="button_start">Start</string>
+    <string name="button_stop">Stop</string>
+
+    <!-- Permissions and errors -->
+    <string name="permission_granted">Camera permission granted - flashlight ready!</string>
+    <string name="permission_denied">Camera permission denied - flashlight won\'t work</string>
+    <string name="no_flashlight">No flashlight found on this device</string>
+    <string name="flashlight_not_available">Flashlight not available</string>
+    <string name="permission_required">Camera permission required for flashlight</string>
+    <string name="flashlight_failed">Failed to turn on flashlight: %s</string>
+    <string name="unexpected_error">Unexpected error: %s</string>
+</resources>

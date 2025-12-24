@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Fietslampie</string>
+    <string name="app_title">Fietslampie</string>
+    <string name="subtitle">Notfall-Fahrradlicht</string>
+    <string name="description">Möchten Sie nach Hause radeln, haben aber kein Fahrradlicht? Bleiben Sie sicher, indem Sie die Taste drücken und Ihr Telefon über Ihre Schulter halten, damit die Personen hinter Ihnen das rote Licht Ihres Bildschirms sehen können und die Taschenlampe Ihren Weg voraus beleuchtet.</string>
+    <string name="kofi_support">App gefällt dir? Spendier mir einen Kaffee! ☕</string>
+    <string name="kofi_url">https://ko-fi.com/bobsico</string>
+    <string name="button_start">Start</string>
+    <string name="button_stop">Stopp</string>
+
+    <!-- Permissions and errors -->
+    <string name="permission_granted">Kameraberechtigung erteilt - Taschenlampe bereit!</string>
+    <string name="permission_denied">Kameraberechtigung verweigert - Taschenlampe funktioniert nicht</string>
+    <string name="no_flashlight">Keine Taschenlampe auf diesem Gerät gefunden</string>
+    <string name="flashlight_not_available">Taschenlampe nicht verfügbar</string>
+    <string name="permission_required">Kameraberechtigung für Taschenlampe erforderlich</string>
+    <string name="flashlight_failed">Taschenlampe konnte nicht eingeschaltet werden: %s</string>
+    <string name="unexpected_error">Unerwarteter Fehler: %s</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Fietslampie</string>
+    <string name="app_title">Fietslampie</string>
+    <string name="subtitle">Luz de emergencia para bicicleta</string>
+    <string name="description">¿Quieres volver a casa en bicicleta pero no tienes luz? Mantente seguro presionando el botón y sosteniendo tu teléfono sobre tu hombro para que los que están detrás puedan ver la luz roja de tu pantalla y la linterna ilumine tu camino.</string>
+    <string name="kofi_support">¿Te gusta la app? ¡Invítame a un café! ☕</string>
+    <string name="kofi_url">https://ko-fi.com/bobsico</string>
+    <string name="button_start">Iniciar</string>
+    <string name="button_stop">Detener</string>
+
+    <!-- Permissions and errors -->
+    <string name="permission_granted">Permiso de cámara concedido - ¡linterna lista!</string>
+    <string name="permission_denied">Permiso de cámara denegado - la linterna no funcionará</string>
+    <string name="no_flashlight">No se encontró linterna en este dispositivo</string>
+    <string name="flashlight_not_available">Linterna no disponible</string>
+    <string name="permission_required">Se requiere permiso de cámara para la linterna</string>
+    <string name="flashlight_failed">Error al encender la linterna: %s</string>
+    <string name="unexpected_error">Error inesperado: %s</string>
+</resources>

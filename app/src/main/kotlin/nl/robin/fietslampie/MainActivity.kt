@@ -289,6 +289,23 @@ fun FietslampieScreen(onToggleLight: (Boolean) -> Unit) {
                     }
                 )
 
+                Spacer(modifier = Modifier.height(12.dp))
+
+                // Legal disclaimer link
+                Text(
+                    text = context.getString(R.string.legal_disclaimer),
+                    fontSize = 12.sp,
+                    color = Color.Yellow.copy(alpha = 0.85f),
+                    textAlign = TextAlign.Center,
+                    modifier = Modifier.clickable {
+                        val intent = android.content.Intent(
+                            android.content.Intent.ACTION_VIEW,
+                            android.net.Uri.parse(context.getString(R.string.legal_url))
+                        )
+                        context.startActivity(intent)
+                    }
+                )
+
                 Spacer(modifier = Modifier.weight(1f))
 
                 // Toggle button

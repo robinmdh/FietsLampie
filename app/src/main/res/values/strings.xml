@@ -6,6 +6,8 @@
     <string name="description">Want to cycle home but have no bike light? Stay safe by pressing the button and holding your phone above your shoulder so those behind you can see the red light of your screen and the flashlight illuminates your path forward.</string>
     <string name="kofi_support">Enjoying the app? Buy me a coffee! ☕</string>
     <string name="kofi_url">https://ko-fi.com/bobsico</string>
+    <string name="legal_disclaimer">⚠️ Legal Disclaimer - Emergency Use Only</string>
+    <string name="legal_url">https://github.com/robinmdh/FietsLampie/blob/main/PRIVACY_POLICY.md</string>
     <string name="button_start">Start</string>
     <string name="button_stop">Stop</string>
 

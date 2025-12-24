@@ -6,6 +6,8 @@
     <string name="description">¿Quieres volver a casa en bicicleta pero no tienes luz? Mantente seguro presionando el botón y sosteniendo tu teléfono sobre tu hombro para que los que están detrás puedan ver la luz roja de tu pantalla y la linterna ilumine tu camino.</string>
     <string name="kofi_support">¿Te gusta la app? ¡Invítame a un café! ☕</string>
     <string name="kofi_url">https://ko-fi.com/bobsico</string>
+    <string name="legal_disclaimer">⚠️ Aviso Legal - Solo Uso de Emergencia</string>
+    <string name="legal_url">https://github.com/robinmdh/FietsLampie/blob/main/PRIVACY_POLICY.md</string>
     <string name="button_start">Iniciar</string>
     <string name="button_stop">Detener</string>
 

@@ -2,6 +2,20 @@
 
 Een noodlampje app voor fietsers die zonder verlichting onderweg zijn.
 
+## ⚠️ BELANGRIJKE DISCLAIMER
+
+**DIT IS GEEN VERVANGING VOOR OFFICIËLE FIETSVERLICHTING!**
+
+Fietslampie is een **noodoplossing** voor uitzonderlijke situaties. Deze app:
+- ❌ Vervangt GEEN wettelijk goedgekeurde fietsverlichting
+- ❌ Voldoet mogelijk NIET aan lokale verkeersregels
+- ❌ Biedt GEEN garantie tegen boetes of aansprakelijkheid
+- ✅ Is bedoeld voor noodgevallen wanneer je geen andere optie hebt
+
+**Gebruik op eigen risico. Koop echte fietslichten voor regelmatig gebruik!**
+
+---
+
 ## Beschrijving
 
 Fietslampie is een Android-app die je telefoon omtovert tot een noodlampje voor je fiets. De app:
@@ -35,6 +49,20 @@ Fietslampie is een Android-app die je telefoon omtovert tot een noodlampje voor 
 
 De codebase is voorbereid om in de toekomst ook iOS ondersteuning toe te voegen met Kotlin Multiplatform Mobile (KMM).
 
-## Veiligheidsopmerking
+## 📜 Juridische Informatie
 
-Dit is een noodoplossing. Voor regelmatig fietsen wordt aangeraden om echte fietsverlichting te gebruiken die voldoet aan de wettelijke eisen.
+**Aansprakelijkheid**: De ontwikkelaars van Fietslampie accepteren geen verantwoordelijkheid voor:
+- Verkeersboetes of overtredingen
+- Ongevallen of verwondingen tijdens gebruik
+- Niet-naleving van lokale verkeersregels
+- Andere directe of indirecte schade
+
+Voor regelmatig fietsen: gebruik altijd gecertificeerde fietsverlichting die voldoet aan de wettelijke eisen in jouw regio.
+
+## Licentie
+
+MIT License - zie LICENSE bestand voor details.
+
+## Privacy
+
+Fietslampie verzamelt GEEN gegevens. Zie [PRIVACY_POLICY.md](PRIVACY_POLICY.md) voor details.

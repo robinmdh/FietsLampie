@@ -4,8 +4,10 @@
     <string name="app_title">Fietslampie</string>
     <string name="subtitle">Éclairage d\'urgence pour vélo</string>
     <string name="description">Vous voulez rentrer à vélo mais vous n\'avez pas d\'éclairage de vélo ? Restez en sécurité en appuyant sur le bouton et en tenant votre téléphone au-dessus de votre épaule pour que ceux derrière vous puissent voir la lumière rouge de votre écran et que la lampe torche éclaire votre chemin.</string>
-    <string name="kofi_support">Vous aimez l\'app ? Offrez-moi un café ! ☕</string>
+    <string name="kofi_support">Vous aimez l\'application ? Offrez-moi un café ! ☕</string>
     <string name="kofi_url">https://ko-fi.com/bobsico</string>
+    <string name="legal_disclaimer">⚠️ Avertissement Légal - Usage d\'Urgence Uniquement</string>
+    <string name="legal_url">https://github.com/robinmdh/FietsLampie/blob/main/PRIVACY_POLICY.md</string>
     <string name="button_start">Démarrer</string>
     <string name="button_stop">Arrêter</string>
 

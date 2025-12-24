@@ -104,10 +104,55 @@ Fietslampie is open source software. You can review the source code to independe
 
 **Repository**: [FietsLampie](https://github.com/robinmdh/FietsLampie)
 
+## Legal Disclaimer and Limitation of Liability
+
+**IMPORTANT: THIS APP IS FOR EMERGENCY USE ONLY**
+
+Fietslampie is provided as an emergency backup solution and does NOT replace proper, legally-approved bicycle lighting equipment.
+
+### Use at Your Own Risk
+
+BY USING THIS APP, YOU ACKNOWLEDGE AND AGREE THAT:
+
+1. **Not a Legal Replacement**: This app does not replace certified bicycle lights that meet local traffic regulations. Many jurisdictions require specific types of lights (reflectors, steady beams, specific brightness levels, etc.) that this app cannot provide.
+
+2. **No Guarantee of Acceptance**: We make no representation or warranty that law enforcement, traffic authorities, or courts will accept this app as compliant with bicycle lighting laws in your jurisdiction.
+
+3. **User Responsibility**: You are solely responsible for:
+   - Understanding and complying with all local traffic laws
+   - Ensuring you have proper bicycle lighting equipment
+   - Any fines, penalties, or legal consequences resulting from non-compliance
+   - Your safety and the safety of others on the road
+
+4. **Emergency Use Only**: This app should only be used in emergency situations when you have no access to proper bicycle lights and need to get home safely.
+
+5. **No Liability**: The developers, contributors, and distributors of Fietslampie shall not be held liable for:
+   - Traffic violations, fines, or penalties
+   - Accidents, injuries, or damages resulting from use of the app
+   - Failure of the app to function as expected
+   - Any other direct, indirect, incidental, or consequential damages
+
+6. **Best Practices**: For regular cycling, always use:
+   - Front white light (steady or flashing)
+   - Rear red light or reflector
+   - Side reflectors
+   - Equipment that meets your local legal requirements
+
+### Assumption of Risk
+
+You expressly assume all risks associated with using this app as a bicycle light substitute. The app is provided "AS IS" without warranties of any kind, either express or implied.
+
+### Indemnification
+
+You agree to indemnify, defend, and hold harmless the developers and contributors of Fietslampie from any claims, damages, losses, liabilities, and expenses (including legal fees) arising from your use of the app.
+
 ## Summary
 
 **In Plain Language:**
 Fietslampie is a privacy-first app. We don't collect, store, or share any of your information. Ever. The app works entirely on your phone, requires no internet, and has no tracking. Your privacy is guaranteed by design, not just by policy.
+
+**Safety Notice:**
+This is an emergency tool only. Get proper bike lights! We're not responsible if you get fined or have an accident. Use real lights for regular cycling.
 
 ---
 

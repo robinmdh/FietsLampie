@@ -4,8 +4,10 @@
     <string name="app_title">Fietslampie</string>
     <string name="subtitle">Nødlys til cykel</string>
     <string name="description">Vil du cykle hjem, men har du ikke cykellys? Vær sikker ved at trykke på knappen og holde telefonen over din skulder, så folk bag dig kan se det røde lys fra din skærm, og lygten oplyser din vej fremad.</string>
-    <string name="kofi_support">Kan du lide appen? Køb mig en kaffe! ☕</string>
+    <string name="kofi_support">Kan du lide appen? Køb en kaffe til mig! ☕</string>
     <string name="kofi_url">https://ko-fi.com/bobsico</string>
+    <string name="legal_disclaimer">⚠️ Juridisk Ansvarsfraskrivelse - Kun Nødbrug</string>
+    <string name="legal_url">https://github.com/robinmdh/FietsLampie/blob/main/PRIVACY_POLICY.md</string>
     <string name="button_start">Start</string>
     <string name="button_stop">Stop</string>
 

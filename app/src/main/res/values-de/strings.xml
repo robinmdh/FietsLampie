@@ -6,6 +6,8 @@
     <string name="description">Möchten Sie nach Hause radeln, haben aber kein Fahrradlicht? Bleiben Sie sicher, indem Sie die Taste drücken und Ihr Telefon über Ihre Schulter halten, damit die Personen hinter Ihnen das rote Licht Ihres Bildschirms sehen können und die Taschenlampe Ihren Weg voraus beleuchtet.</string>
     <string name="kofi_support">App gefällt dir? Spendier mir einen Kaffee! ☕</string>
     <string name="kofi_url">https://ko-fi.com/bobsico</string>
+    <string name="legal_disclaimer">⚠️ Haftungsausschluss - Nur Notfallgebrauch</string>
+    <string name="legal_url">https://github.com/robinmdh/FietsLampie/blob/main/PRIVACY_POLICY.md</string>
     <string name="button_start">Start</string>
     <string name="button_stop">Stopp</string>
 

@@ -4,8 +4,10 @@
     <string name="app_title">Fietslampie</string>
     <string name="subtitle">Noodlampje voor de fiets</string>
     <string name="description">Wil je naar huis fietsen maar heb je geen fietslampje? Blijf veilig door op de knop te drukken en je telefoon boven je schouder te houden zodat mensen achter je het rode licht van je scherm kunnen zien en de zaklamp je pad vooruit verlicht.</string>
-    <string name="kofi_support">Blij met de app? Trakteer me op een koffie! ☕</string>
+    <string name="kofi_support">Vind je de app leuk? Trakteer me op een koffie! ☕</string>
     <string name="kofi_url">https://ko-fi.com/bobsico</string>
+    <string name="legal_disclaimer">⚠️ Juridische Disclaimer - Alleen Noodgebruik</string>
+    <string name="legal_url">https://github.com/robinmdh/FietsLampie/blob/main/PRIVACY_POLICY.md</string>
     <string name="button_start">Start</string>
     <string name="button_stop">Stop</string>
 
